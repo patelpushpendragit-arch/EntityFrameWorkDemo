@@ -1,0 +1,15 @@
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\bin\Debug\net8.0\CleanArchitectureDemo.Application.deps.json
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\bin\Debug\net8.0\CleanArchitectureDemo.Application.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\bin\Debug\net8.0\CleanArchitectureDemo.Application.pdb
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\bin\Debug\net8.0\CleanArchitectureDemo.Domain.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\bin\Debug\net8.0\CleanArchitectureDemo.Domain.pdb
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.csproj.AssemblyReference.cache
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.AssemblyInfoInputs.cache
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.AssemblyInfo.cs
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.csproj.CoreCompileInputs.cache
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArc.B82A0A37.Up2Date
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\refint\CleanArchitectureDemo.Application.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\CleanArchitectureDemo.Application.pdb
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Application\obj\Debug\net8.0\ref\CleanArchitectureDemo.Application.dll
