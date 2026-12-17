@@ -1,0 +1,12 @@
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\bin\Debug\net8.0\CleanArchitectureDemo.Domain.deps.json
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\bin\Debug\net8.0\CleanArchitectureDemo.Domain.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\bin\Debug\net8.0\CleanArchitectureDemo.Domain.pdb
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArchitectureDemo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArchitectureDemo.Domain.AssemblyInfoInputs.cache
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArchitectureDemo.Domain.AssemblyInfo.cs
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArchitectureDemo.Domain.csproj.CoreCompileInputs.cache
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArchitectureDemo.Domain.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\refint\CleanArchitectureDemo.Domain.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArchitectureDemo.Domain.pdb
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\ref\CleanArchitectureDemo.Domain.dll
+D:\Practical\CleanArchitectureDemo\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net8.0\CleanArc.C06C36D2.Up2Date
