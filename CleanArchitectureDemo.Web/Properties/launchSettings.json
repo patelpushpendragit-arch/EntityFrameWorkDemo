@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "CleanArchitectureDemo.Web": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:55714;http://localhost:55715"
+    }
+  }
+}
